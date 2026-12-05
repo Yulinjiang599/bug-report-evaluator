@@ -16,13 +16,14 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "httpx"]
+dev = ["pytest", "httpx", "tomli; python_version < '3.11'"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
 "integration" = ["templates/*.html", "supported_repos.txt"]
+"input_evaluation" = ["data/quality-criteria.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
